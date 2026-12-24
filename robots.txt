@@ -1,0 +1,5 @@
+User-Agent: *
+Disallow: /api/
+Disallow: /admin
+
+Sitemap: https://akhilpandey.page/sitemap.xml
